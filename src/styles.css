@@ -1,0 +1,17 @@
+.comment {
+  border-left: 1px solid black;
+  margin-left: 1rem;
+}
+
+.comment-content {
+  display: flex;
+  gap: 5rem;
+  padding: 0.5rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
